@@ -1,0 +1,9 @@
+# LabDoku Desktop - Abhaengigkeiten
+# =================================
+# Die Anwendung selbst benoetigt zur LAUFZEIT KEINE externen Pakete:
+# tkinter, sqlite3, json, csv usw. sind Teil der Python-Standardbibliothek.
+# (tkinter ist bei der offiziellen Windows-Python-Installation enthalten.)
+#
+# Die folgenden Pakete werden nur zum BAUEN der Windows-.exe gebraucht:
+pyinstaller==6.11.1
+pillow==10.4.0
