@@ -1,0 +1,6 @@
+# Labor-Tycoon nutzt ausschliesslich die Python-Standardbibliothek (inkl. tkinter).
+# tkinter ist bei Standard-Python-Installationen enthalten (unter Linux ggf.
+# nachzuinstallieren: sudo apt install python3-tk).
+#
+# Fuer ein spaeteres Windows-Build (analog MessKomplize) kann pyinstaller genutzt werden:
+# pyinstaller==6.11.1
